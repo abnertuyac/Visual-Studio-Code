@@ -1,0 +1,1784 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flooded.com Local Partner Program — Earn $300 + $100 Per Visit</title>
+<meta name="description" content="Partner with Flooded.com and earn a $300 signing grant, $50/month retainer, and $100 per confirmed visit, fire, or mold restoration job booked from your store. Zero risk. Real money.">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy:    #0B1F3A;
+  --navy2:   #112846;
+  --blue:    #1565C0;
+  --blue2:   #1976D2;
+  --sky:     #29B6F6;
+  --teal:    #00ACC1;
+  --green:   #2E7D32;
+  --green2:  #43A047;
+  --amber:   #F57F17;
+  --gold:    #FFB300;
+  --white:   #FFFFFF;
+  --off:     #F4F7FB;
+  --muted:   #8BA5C4;
+  --text:    #1C2B3A;
+  --textlt:  #4A6380;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--white);
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+/* ===================== NAV ===================== */
+nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background: rgba(11,31,58,0.96);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  padding: 0 40px;
+  height: 64px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+
+.nav-brand {
+  font-family: 'DM Serif Display', serif;
+  font-size: 22px;
+  color: var(--white);
+  text-decoration: none;
+  letter-spacing: -0.5px;
+}
+.nav-brand span { color: var(--sky); }
+
+.nav-links {
+  display: flex; gap: 32px; list-style: none;
+}
+.nav-links a {
+  color: var(--muted); text-decoration: none; font-size: 14px;
+  font-weight: 500; transition: color 0.2s; letter-spacing: 0.02em;
+}
+.nav-links a:hover { color: var(--white); }
+
+.nav-cta {
+  background: var(--sky); color: var(--navy);
+  padding: 9px 22px; border-radius: 6px;
+  font-size: 14px; font-weight: 700; text-decoration: none;
+  transition: background 0.2s, transform 0.15s;
+  letter-spacing: 0.01em;
+}
+.nav-cta:hover { background: #4FC3F7; transform: translateY(-1px); }
+
+/* ===================== HERO ===================== */
+.hero {
+  min-height: 100vh;
+  background: var(--navy);
+  position: relative;
+  display: flex; align-items: center;
+  overflow: hidden;
+  padding-top: 64px;
+}
+
+.hero-bg {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 80% 60% at 70% 40%, rgba(21,101,192,0.18) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 40% at 20% 80%, rgba(0,172,193,0.1) 0%, transparent 50%),
+    radial-gradient(ellipse 30% 30% at 80% 10%, rgba(41,182,246,0.08) 0%, transparent 50%);
+}
+
+.hero-grid {
+  position: absolute; inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+  background-size: 60px 60px;
+  mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black 30%, transparent 80%);
+}
+
+.hero-inner {
+  position: relative; z-index: 2;
+  max-width: 1200px; margin: 0 auto;
+  padding: 80px 40px;
+  display: grid; grid-template-columns: 1fr 420px; gap: 80px; align-items: center;
+}
+
+.hero-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(41,182,246,0.12);
+  border: 1px solid rgba(41,182,246,0.3);
+  color: var(--sky); font-size: 12px; font-weight: 700;
+  letter-spacing: 0.15em; text-transform: uppercase;
+  padding: 6px 14px; border-radius: 20px;
+  margin-bottom: 28px;
+}
+.hero-eyebrow::before { content: ''; width: 6px; height: 6px; background: var(--sky); border-radius: 50%; }
+
+.hero-headline {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(42px, 5vw, 64px);
+  color: var(--white);
+  line-height: 1.08;
+  letter-spacing: -1.5px;
+  margin-bottom: 24px;
+}
+.hero-headline em { color: var(--sky); font-style: italic; }
+
+.hero-sub {
+  font-size: 18px; color: var(--muted); line-height: 1.7;
+  max-width: 520px; margin-bottom: 44px; font-weight: 300;
+}
+.hero-sub strong { color: #90CAF9; font-weight: 600; }
+
+.hero-badges {
+  display: flex; gap: 12px; flex-wrap: nowrap; margin-bottom: 44px;
+}
+.badge {
+  display: flex; align-items: center; gap: 8px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.1);
+  color: var(--white); padding: 8px 16px; border-radius: 8px;
+  font-size: 13px; font-weight: 500;
+}
+.badge-icon { font-size: 16px; }
+
+.hero-proof {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+  margin-top: 32px;
+}
+.proof-item {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 18px 14px;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+.proof-num {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(28px, 3vw, 36px);
+  color: var(--sky);
+  line-height: 1;
+}
+.proof-label { font-size: 12px; color: var(--muted); margin-top: 8px; font-weight: 500; }
+
+/* HERO CARD */
+.hero-card {
+  background: var(--white);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 40px 80px rgba(0,0,0,0.4), 0 0 0 1px rgba(255,255,255,0.05);
+  animation: floatCard 6s ease-in-out infinite;
+}
+
+@keyframes floatCard {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.card-header {
+  background: linear-gradient(135deg, var(--navy), var(--navy2));
+  padding: 28px 32px;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+.card-header-label {
+  font-size: 11px; color: var(--muted); letter-spacing: 0.15em;
+  text-transform: uppercase; font-weight: 600; margin-bottom: 6px;
+}
+.card-header-title {
+  font-family: 'DM Serif Display', serif;
+  font-size: 22px; color: var(--white);
+}
+
+.card-body { padding: 28px 32px; }
+
+.card-grant {
+  text-align: center;
+  background: linear-gradient(135deg, #E3F2FD, #BBDEFB);
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(21,101,192,0.15);
+}
+.card-grant-label { font-size: 11px; color: var(--blue); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+.card-grant-amount {
+  font-family: 'DM Serif Display', serif;
+  font-size: 72px; color: var(--navy); line-height: 1;
+  margin: 4px 0;
+}
+.card-grant-sub { font-size: 13px; color: var(--blue); font-weight: 500; }
+
+.card-perks { display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px; }
+.card-perk {
+  display: flex; align-items: center; gap: 12px;
+  padding: 12px 14px;
+  border-radius: 8px; border: 1px solid #E8EEF5;
+  background: var(--off);
+}
+.perk-icon { font-size: 20px; flex-shrink: 0; }
+.perk-text { font-size: 13px; color: var(--text); font-weight: 500; line-height: 1.3; }
+.perk-text strong { color: var(--navy); display: block; }
+
+.card-btn {
+  display: block; width: 100%;
+  background: var(--blue); color: var(--white);
+  text-align: center; padding: 16px;
+  border-radius: 10px; font-size: 16px; font-weight: 700;
+  text-decoration: none; letter-spacing: 0.01em;
+  transition: background 0.2s, transform 0.15s;
+}
+.card-btn:hover { background: var(--blue2); transform: translateY(-1px); }
+.card-note { font-size: 11px; color: #999; text-align: center; margin-top: 10px; }
+
+/* ===================== SECTIONS ===================== */
+.section { padding: 100px 40px; }
+.section-inner { max-width: 1200px; margin: 0 auto; }
+
+.section-label {
+  font-size: 11px; color: var(--blue); letter-spacing: 0.2em;
+  text-transform: uppercase; font-weight: 700; margin-bottom: 16px;
+}
+.section-title {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(32px, 4vw, 48px);
+  color: var(--navy); line-height: 1.1; letter-spacing: -1px;
+  margin-bottom: 20px;
+}
+.section-sub {
+  font-size: 17px; color: var(--textlt); line-height: 1.7;
+  max-width: 580px; font-weight: 300;
+}
+
+/* ===================== WHO SECTION ===================== */
+.who { background: var(--off); }
+
+.who-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+  margin-top: 60px;
+}
+
+.who-card {
+  background: var(--white);
+  border-radius: 16px;
+  padding: 32px 28px;
+  border: 1px solid #E0EAF5;
+  transition: transform 0.2s, box-shadow 0.2s;
+  position: relative; overflow: hidden;
+}
+.who-card::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--blue), var(--sky));
+}
+.who-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(21,101,192,0.12); }
+
+.who-icon { font-size: 36px; margin-bottom: 16px; }
+.who-title { font-family: 'DM Serif Display', serif; font-size: 20px; color: var(--navy); margin-bottom: 10px; }
+.who-desc { font-size: 14px; color: var(--textlt); line-height: 1.6; margin-bottom: 16px; }
+.who-why {
+  background: #EBF5FB;
+  border-radius: 8px; padding: 10px 14px;
+  font-size: 12px; color: var(--blue); font-weight: 600;
+  line-height: 1.4;
+}
+
+/* ===================== WHY IT WORKS ===================== */
+.why-grid {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 60px; align-items: center; margin-top: 60px;
+}
+
+.why-visual {
+  background: var(--navy);
+  border-radius: 20px; padding: 48px 40px;
+  position: relative; overflow: hidden;
+}
+.why-visual::before {
+  content: '';
+  position: absolute; top: -60px; right: -60px;
+  width: 200px; height: 200px;
+  background: radial-gradient(circle, rgba(41,182,246,0.15), transparent 70%);
+  border-radius: 50%;
+}
+
+.scenario-title {
+  font-size: 11px; color: var(--sky); letter-spacing: 0.15em;
+  text-transform: uppercase; font-weight: 700; margin-bottom: 20px;
+}
+.scenario {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 12px; padding: 20px;
+  margin-bottom: 16px;
+}
+.scenario-head { font-size: 14px; color: var(--muted); margin-bottom: 8px; font-weight: 500; }
+.scenario-body { font-size: 15px; color: var(--white); line-height: 1.5; }
+.scenario-body strong { color: var(--sky); }
+.scenario-earn {
+  display: inline-block; margin-top: 10px;
+  background: rgba(46,125,50,0.2); border: 1px solid rgba(67,160,71,0.4);
+  color: #81C784; padding: 4px 10px; border-radius: 20px;
+  font-size: 12px; font-weight: 700;
+}
+
+.why-points { display: flex; flex-direction: column; gap: 28px; }
+.why-point { display: flex; gap: 20px; }
+.why-point-icon {
+  width: 48px; height: 48px;
+  background: linear-gradient(135deg, #E3F2FD, #BBDEFB);
+  border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px; flex-shrink: 0;
+}
+.why-point-title { font-size: 16px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+.why-point-desc { font-size: 14px; color: var(--textlt); line-height: 1.6; }
+
+/* ===================== WHAT YOU GET ===================== */
+.benefits { background: var(--navy); }
+.benefits .section-title { color: var(--white); }
+.benefits .section-sub { color: var(--muted); }
+.benefits .section-label { color: var(--sky); }
+
+.benefits-grid {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px;
+  margin-top: 60px;
+}
+
+.benefit-card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 16px; padding: 36px 32px;
+  transition: background 0.2s, border-color 0.2s;
+}
+.benefit-card:hover {
+  background: rgba(255,255,255,0.07);
+  border-color: rgba(41,182,246,0.3);
+}
+
+.benefit-num {
+  font-family: 'DM Serif Display', serif;
+  font-size: 48px; color: rgba(41,182,246,0.2);
+  line-height: 1; margin-bottom: 12px;
+}
+.benefit-icon { font-size: 32px; margin-bottom: 16px; }
+.benefit-title { font-size: 20px; font-weight: 700; color: var(--white); margin-bottom: 12px; }
+.benefit-amount {
+  display: inline-block;
+  font-family: 'DM Serif Display', serif;
+  font-size: 28px; color: var(--sky);
+  margin-bottom: 12px;
+}
+.benefit-desc { font-size: 14px; color: var(--muted); line-height: 1.7; }
+.benefit-detail {
+  margin-top: 16px; padding-top: 16px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  font-size: 13px; color: rgba(139,165,196,0.8); line-height: 1.6;
+}
+
+/* ===================== HOW IT WORKS ===================== */
+.steps-section { background: var(--off); }
+
+.steps-timeline {
+  position: relative;
+  margin-top: 64px;
+}
+.steps-timeline::before {
+  content: '';
+  position: absolute; left: 32px; top: 0; bottom: 0;
+  width: 2px;
+  background: linear-gradient(to bottom, var(--blue), var(--sky), var(--teal));
+}
+
+.step-item {
+  display: grid; grid-template-columns: 64px 1fr; gap: 32px;
+  margin-bottom: 48px; position: relative;
+}
+
+.step-dot {
+  width: 64px; height: 64px;
+  background: var(--blue);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'DM Serif Display', serif;
+  font-size: 24px; color: var(--white);
+  border: 4px solid var(--off);
+  flex-shrink: 0; z-index: 1;
+  box-shadow: 0 4px 20px rgba(21,101,192,0.3);
+}
+
+.step-content {
+  background: var(--white);
+  border-radius: 16px; padding: 32px;
+  border: 1px solid #E0EAF5;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+}
+
+.step-label {
+  font-size: 11px; color: var(--blue); letter-spacing: 0.15em;
+  text-transform: uppercase; font-weight: 700; margin-bottom: 8px;
+}
+.step-title {
+  font-family: 'DM Serif Display', serif;
+  font-size: 22px; color: var(--navy); margin-bottom: 12px;
+}
+.step-desc { font-size: 15px; color: var(--textlt); line-height: 1.7; }
+.step-callout {
+  margin-top: 16px;
+  background: #E8F5E9;
+  border-left: 3px solid var(--green2);
+  border-radius: 0 8px 8px 0;
+  padding: 12px 16px;
+  font-size: 13px; color: var(--green); font-weight: 600;
+}
+
+/* ===================== EARNINGS CALCULATOR ===================== */
+.calc-section { background: var(--white); }
+
+.calc-box {
+  background: var(--navy);
+  border-radius: 24px;
+  padding: 56px;
+  margin-top: 60px;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start;
+  position: relative; overflow: hidden;
+}
+.calc-box::before {
+  content: '';
+  position: absolute; top: -80px; right: -80px;
+  width: 300px; height: 300px;
+  background: radial-gradient(circle, rgba(21,101,192,0.2), transparent 70%);
+  border-radius: 50%;
+}
+
+.calc-left {}
+.calc-title {
+  font-family: 'DM Serif Display', serif;
+  font-size: 36px; color: var(--white); line-height: 1.1;
+  margin-bottom: 12px; letter-spacing: -0.5px;
+}
+.calc-sub { font-size: 15px; color: var(--muted); line-height: 1.6; margin-bottom: 36px; }
+
+.calc-slider-group { margin-bottom: 28px; }
+.calc-slider-label {
+  display: flex; justify-content: space-between;
+  font-size: 14px; color: var(--muted); margin-bottom: 10px; font-weight: 500;
+}
+.calc-slider-label span:last-child { color: var(--sky); font-weight: 700; font-size: 16px; }
+input[type=range] {
+  width: 100%; height: 6px; -webkit-appearance: none;
+  background: rgba(255,255,255,0.1); border-radius: 3px; cursor: pointer;
+  outline: none;
+}
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 20px; height: 20px;
+  background: var(--sky); border-radius: 50%;
+  border: 3px solid var(--navy);
+  box-shadow: 0 2px 8px rgba(41,182,246,0.4);
+  cursor: pointer;
+}
+
+.calc-right { position: relative; z-index: 1; }
+.calc-result {
+  background: var(--white);
+  border-radius: 16px; padding: 36px;
+}
+.calc-result-label { font-size: 12px; color: var(--textlt); letter-spacing: 0.1em; text-transform: uppercase; font-weight: 700; margin-bottom: 4px; }
+.calc-total {
+  font-family: 'DM Serif Display', serif;
+  font-size: 56px; color: var(--navy); line-height: 1;
+  margin-bottom: 4px;
+}
+.calc-period { font-size: 14px; color: var(--textlt); margin-bottom: 24px; }
+
+.calc-breakdown { border-top: 1px solid #E0EAF5; padding-top: 20px; }
+.calc-row {
+  display: flex; justify-content: space-between;
+  padding: 8px 0; font-size: 14px;
+  border-bottom: 1px solid #F0F4F8;
+}
+.calc-row:last-child { border-bottom: none; }
+.calc-row span:first-child { color: var(--textlt); }
+.calc-row span:last-child { font-weight: 700; color: var(--navy); }
+.calc-row.highlight span:last-child { color: var(--blue); font-size: 16px; }
+
+/* ===================== WHAT WE ASK ===================== */
+.ask-section { background: var(--off); }
+
+.ask-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 60px;
+  margin-top: 60px; align-items: start;
+}
+
+.ask-list { display: flex; flex-direction: column; gap: 16px; }
+.ask-item {
+  display: flex; gap: 16px;
+  background: var(--white);
+  border-radius: 12px; padding: 20px 24px;
+  border: 1px solid #E0EAF5;
+}
+.ask-check {
+  width: 28px; height: 28px;
+  background: #E8F5E9; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 13px; flex-shrink: 0; margin-top: 1px;
+}
+.ask-text-title { font-size: 15px; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
+.ask-text-desc { font-size: 13px; color: var(--textlt); line-height: 1.5; }
+
+.not-ask {
+  background: var(--white);
+  border-radius: 16px; padding: 36px;
+  border: 1px solid #E0EAF5;
+}
+.not-ask-title {
+  font-family: 'DM Serif Display', serif;
+  font-size: 22px; color: var(--navy); margin-bottom: 20px;
+}
+.not-list { display: flex; flex-direction: column; gap: 12px; }
+.not-item {
+  display: flex; gap: 12px; align-items: flex-start;
+  font-size: 14px; color: var(--textlt); line-height: 1.5;
+}
+.not-x {
+  width: 22px; height: 22px;
+  background: #FFEBEE; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 11px; color: #E53935; flex-shrink: 0; margin-top: 1px; font-weight: 700;
+}
+
+/* ===================== FAQ ===================== */
+.faq-section { background: var(--white); }
+
+.faq-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 24px;
+  margin-top: 60px;
+}
+
+.faq-item {
+  background: var(--off);
+  border-radius: 12px; padding: 28px;
+  border: 1px solid #E0EAF5;
+}
+.faq-q { font-size: 15px; font-weight: 700; color: var(--navy); margin-bottom: 10px; }
+.faq-a { font-size: 14px; color: var(--textlt); line-height: 1.7; }
+.faq-a strong { color: var(--navy); }
+
+/* ===================== TESTIMONIALS ===================== */
+.testi-section { background: var(--off); }
+
+.testi-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+  margin-top: 60px;
+}
+
+.testi-card {
+  background: var(--white);
+  border-radius: 16px; padding: 32px;
+  border: 1px solid #E0EAF5;
+  position: relative;
+}
+.testi-quote {
+  font-family: 'DM Serif Display', serif;
+  font-size: 64px; color: #D6E4F5;
+  line-height: 0.5; margin-bottom: 16px;
+}
+.testi-text { font-size: 15px; color: var(--textlt); line-height: 1.7; margin-bottom: 20px; font-style: italic; }
+.testi-author { display: flex; align-items: center; gap: 12px; }
+.testi-avatar {
+  width: 44px; height: 44px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--blue), var(--sky));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px;
+}
+.testi-name { font-size: 14px; font-weight: 700; color: var(--navy); }
+.testi-store { font-size: 12px; color: var(--muted); }
+.testi-earnings {
+  position: absolute; top: 20px; right: 20px;
+  background: #E8F5E9; border: 1px solid #A5D6A7;
+  color: var(--green); padding: 4px 10px; border-radius: 20px;
+  font-size: 12px; font-weight: 700;
+}
+
+/* ===================== SIGN-UP FORM ===================== */
+.signup-section { background: var(--navy); }
+.signup-section .section-title { color: var(--white); }
+.signup-section .section-label { color: var(--sky); }
+
+.signup-inner {
+  max-width: 1200px; margin: 0 auto;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 80px;
+  align-items: start;
+}
+
+.signup-left {}
+.signup-promise {
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 28px;
+}
+.promise-item {
+  display: flex; gap: 12px; align-items: flex-start;
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 10px;
+  padding: 16px;
+}
+.promise-icon { font-size: 22px; flex-shrink: 0; margin-top: 2px; }
+.promise-text { font-size: 13px; color: var(--muted); line-height: 1.55; }
+.promise-text strong { color: var(--white); display: block; margin-bottom: 3px; font-size: 14px; }
+
+.signup-form {
+  background: var(--white);
+  border-radius: 20px; padding: 44px;
+}
+.form-title {
+  font-family: 'DM Serif Display', serif;
+  font-size: 26px; color: var(--navy); margin-bottom: 6px;
+}
+.form-sub { font-size: 14px; color: var(--textlt); margin-bottom: 32px; }
+
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.form-group { margin-bottom: 18px; }
+.form-group.full { grid-column: 1 / -1; }
+
+label {
+  display: block; font-size: 12px; font-weight: 700;
+  color: var(--navy); letter-spacing: 0.05em;
+  text-transform: uppercase; margin-bottom: 6px;
+}
+
+input[type=text], input[type=email], input[type=tel], input[type=url], select, textarea {
+  width: 100%; padding: 12px 16px;
+  border: 1px solid #D0DCE8; border-radius: 8px;
+  font-family: 'DM Sans', sans-serif; font-size: 15px;
+  color: var(--text); background: var(--white);
+  transition: border-color 0.2s, box-shadow 0.2s;
+  outline: none;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: var(--blue);
+  box-shadow: 0 0 0 3px rgba(21,101,192,0.12);
+}
+textarea { resize: vertical; min-height: 80px; }
+
+.form-submit {
+  width: 100%; padding: 16px;
+  background: var(--blue); color: var(--white);
+  border: none; border-radius: 10px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 16px; font-weight: 700; cursor: pointer;
+  transition: background 0.2s, transform 0.15s;
+  letter-spacing: 0.01em; margin-top: 8px;
+}
+.form-submit:hover { background: var(--blue2); transform: translateY(-1px); }
+
+.form-legal { font-size: 11px; color: #999; text-align: center; margin-top: 12px; line-height: 1.5; }
+
+/* VALIDATION UI STYLES */
+.error-field {
+  border-color: #E53935 !important;
+  box-shadow: 0 0 0 3px rgba(229, 57, 53, 0.12) !important;
+}
+
+.success-field {
+  border-color: #2E7D32 !important;
+  box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.12) !important;
+}
+
+.field-error-message {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #C62828;
+  min-height: 18px;
+}
+
+#notification {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%) translateY(100%);
+  background: #E53935;
+  color: white;
+  padding: 16px 24px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  box-shadow: 0 8px 32px rgba(229, 57, 53, 0.3);
+  z-index: 10000;
+  opacity: 0;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  max-width: 90vw;
+  text-align: center;
+}
+
+#notification.show {
+  transform: translateX(-50%) translateY(0);
+  opacity: 1;
+}
+
+#notification.success {
+  background: #2E7D32;
+  box-shadow: 0 8px 32px rgba(46, 125, 50, 0.3);
+}
+
+@media (max-width: 600px) {
+  #notification {
+    bottom: 10px;
+    left: 10px;
+    right: 10px;
+    transform: translateY(100%);
+    border-radius: 12px;
+  }
+  #notification.show {
+    transform: translateY(0);
+  }
+}
+
+/* ===================== FOOTER ===================== */
+footer {
+  background: #060F1E;
+  padding: 40px;
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 16px;
+  border-top: 1px solid rgba(255,255,255,0.05);
+}
+.footer-brand {
+  font-family: 'DM Serif Display', serif;
+  font-size: 20px; color: var(--white);
+}
+.footer-brand span { color: var(--sky); }
+.footer-links { display: flex; gap: 24px; }
+.footer-links a { font-size: 13px; color: var(--muted); text-decoration: none; }
+.footer-links a:hover { color: var(--white); }
+.footer-legal { font-size: 12px; color: #3A5070; }
+
+/* ===================== ANIMATIONS ===================== */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.hero-left > * {
+  animation: fadeUp 0.8s ease both;
+}
+.hero-eyebrow { animation-delay: 0.1s; }
+.hero-headline { animation-delay: 0.2s; }
+.hero-sub { animation-delay: 0.3s; }
+.hero-badges { animation-delay: 0.4s; }
+.hero-proof { animation-delay: 0.5s; }
+.hero-card { animation: fadeUp 0.8s ease 0.3s both; }
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 1120px) {
+  .hero-inner { grid-template-columns: 1fr; gap: 40px; padding: 80px 30px; }
+  .hero-card {
+    display: block;
+    max-width: 720px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 2;
+  }
+  .hero-badges {flex-wrap: wrap;}
+}
+
+@media (max-width: 1024px) {
+  .hero-card { display: none; }
+}
+
+@media (max-width: 900px) {
+  .hero-inner { grid-template-columns: 1fr; }
+  .hero-card { display: none; }
+  .who-grid, .benefits-grid, .faq-grid, .testi-grid { grid-template-columns: 1fr; }
+  .why-grid, .ask-grid, .signup-inner, .calc-box { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+  nav .nav-links { display: none; }
+  .signup-promise {grid-template-columns: 1fr;}
+  .signup-inner > * {
+  min-width: 0;
+  overflow-wrap: break-word;
+  word-break: break-word;
+ }
+ .hero-badges {flex-wrap: wrap;}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-brand" style="text-decoration:none;">
+    <div style="font-family:'DM Serif Display',Georgia,serif; font-size:20px; color:#fff; line-height:1;">Flooded<span style="color:#29B6F6;">.com</span></div>
+    <div style="font-size:9px; color:#8BA5C4; letter-spacing:0.18em; text-transform:uppercase; margin-top:2px; font-family:'DM Sans',Arial,sans-serif;">Partners Program</div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#who">Who Can Partner</a></li>
+    <li><a href="#benefits">What You Earn</a></li>
+    <li><a href="#how">How It Works</a></li>
+    <li><a href="#calculator">Earnings</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <a href="#signup" onclick="document.getElementById('signup').scrollIntoView({behavior:'smooth'});return false;" class="nav-cta" onclick="document.getElementById('signup').scrollIntoView({behavior:'smooth'});return false;">Apply Now →</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-inner">
+    <div class="hero-left">
+      <div class="hero-eyebrow">Flooded.com Certified Local Partner Program</div>
+      <h1 class="hero-headline">
+        We'll pay your<br>store <em>$300</em> just<br>for saying yes.
+      </h1>
+      <p class="hero-sub">
+        We're a local, family-owned water, fire &amp; mold restoration company serving New York for over 30 years.
+        We're looking for <strong>trusted local stores</strong> to partner with — display our sign, earn passive income,
+        and become the most helpful business on your block when disaster strikes.
+        <strong>Zero risk. No selling required.</strong>
+      </p>
+      <div class="hero-badges">
+        <div class="badge"><span class="badge-icon">🔨</span> Hardware Stores</div>
+        <div class="badge"><span class="badge-icon">🧹</span> Cleaning Supply</div>
+        <div class="badge"><span class="badge-icon">🔧</span> Plumbing Supply</div>
+        <div class="badge"><span class="badge-icon">🏠</span> Home Improvement</div>
+      </div>
+      <div class="hero-proof">
+        <div class="proof-item">
+          <div class="proof-num" data-target="300" data-prefix="$">0</div>
+          <div class="proof-label">Signing grant,<br>paid in 14 days</div>
+        </div>
+        <div class="proof-item">
+          <div class="proof-num" data-target="50" data-prefix="$">0</div>
+          <div class="proof-label">Monthly retainer<br>just for your sign</div>
+        </div>
+        <div class="proof-item">
+          <div class="proof-num" data-target="100" data-prefix="$">0</div>
+          <div class="proof-label">Per confirmed visit<br>from your store</div>
+        </div>
+        <div class="proof-item">
+          <div class="proof-num" data-target="0">0</div>
+          <div class="proof-label">Selling required<br>from your side</div>
+        </div>
+        <div class="proof-item">
+          <div class="proof-num" data-target="30" data-suffix="+">0</div>
+          <div class="proof-label">Years serving<br>New York</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <div class="card-header">
+        <div class="card-header-label">Your partner benefits at a glance</div>
+        <div class="card-header-title">Flooded Local Partner</div>
+      </div>
+      <div class="card-body">
+        <div class="card-grant">
+          <div class="card-grant-label">One-time signing grant</div>
+          <div class="card-grant-amount">$300</div>
+          <div class="card-grant-sub">Paid to you within 14 business days</div>
+        </div>
+        <div class="card-perks">
+          <div class="card-perk">
+            <span class="perk-icon">💰</span>
+            <div class="perk-text">
+              <strong>$100 per confirmed visit</strong>
+              Automatic. Every time a customer from your store books with us.
+            </div>
+          </div>
+          <div class="card-perk">
+            <span class="perk-icon">🔗</span>
+            <div class="perk-text">
+              <strong>Backlink to your website</strong>
+              A real do-follow link from Flooded.com — valuable for your Google ranking.
+            </div>
+          </div>
+          <div class="card-perk">
+            <span class="perk-icon">🚶</span>
+            <div class="perk-text">
+              <strong>More foot traffic</strong>
+              Customers dealing with damage need supplies. Our sign sends them to you.
+            </div>
+          </div>
+          <div class="card-perk">
+            <span class="perk-icon">📋</span>
+            <div class="perk-text">
+              <strong>Monthly earnings report</strong>
+              Clear, transparent tracking of every call and every job from your location.
+            </div>
+          </div>
+        </div>
+        <a href="#signup" onclick="document.getElementById('signup').scrollIntoView({behavior:'smooth'});return false;" class="card-btn" onclick="document.getElementById('signup').scrollIntoView({behavior:'smooth'});return false;">Apply to Become a Partner →</a>
+        <div class="card-note">No cost. No obligation. No selling required.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHO CAN PARTNER -->
+<section class="section who" id="who">
+  <div class="section-inner">
+    <div class="section-label">Who this is for</div>
+    <h2 class="section-title">The right partners are already<br>in the right place.</h2>
+    <p class="section-sub">We're looking for independently owned stores whose customers naturally overlap with people dealing with property damage. If customers come through your door worried about their home — you're a fit.</p>
+
+    <div class="who-grid">
+      <div class="who-card">
+        <div class="who-icon">🔨</div>
+        <div class="who-title">Hardware Stores</div>
+        <div class="who-desc">When disaster strikes, your customers turn to you first. Now you can hand them a complete solution — and earn from it. You become the most helpful person in the room, and the store they never forget.</div>
+        <div class="who-why">💡 You become the most valuable stop after a disaster — and earn passively for being there.</div>
+      </div>
+      <div class="who-card">
+        <div class="who-icon">🔧</div>
+        <div class="who-title">Plumbing Supply Stores</div>
+        <div class="who-desc">Your customers are already at the scene of the damage. Being the one who connects them to a trusted restoration team makes you indispensable to them — and earns you $100 every time a visit is confirmed.</div>
+        <div class="who-why">💡 Your customers already need this. You just become the one who has the answer.</div>
+      </div>
+      <div class="who-card">
+        <div class="who-icon">🧹</div>
+        <div class="who-title">Cleaning Supply Stores</div>
+        <div class="who-desc">When customers realize DIY won't fix it, you're the one who saves them. Pointing them to the right team turns a stressful moment into a reason they'll come back to your store again and again.</div>
+        <div class="who-why">💡 You turn their worst moment into their best experience with your store.</div>
+      </div>
+      <div class="who-card">
+        <div class="who-icon">🪣</div>
+        <div class="who-title">Janitorial Supply Stores</div>
+        <div class="who-desc">Property managers trust you to keep their buildings running. Adding restoration to your network makes you an even more essential partner to them — and every confirmed visit earns you $100.</div>
+        <div class="who-why">💡 You become a more complete partner to the property managers who already trust you.</div>
+      </div>
+      <div class="who-card">
+        <div class="who-icon">🎨</div>
+        <div class="who-title">Paint & Home Improvement</div>
+        <div class="who-desc">Homeowners rushing to repair often skip the most critical step first. You become the expert who catches it — and the one they thank when the job actually holds up long-term.</div>
+        <div class="who-why">💡 You become the expert they rely on — not just the store they buy from.</div>
+      </div>
+      <div class="who-card">
+        <div class="who-icon">🏠</div>
+        <div class="who-title">Appliance Repair Shops</div>
+        <div class="who-desc">You fix the source — we fix what it left behind. Offering customers a trusted restoration contact alongside your repair makes you a complete solution, not just a technician.</div>
+        <div class="who-why">💡 You go from fixing an appliance to solving the whole problem. That's a business people talk about.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY IT WORKS -->
+<section class="section" id="why">
+  <div class="section-inner">
+    <div class="section-label">The logic behind it</div>
+    <h2 class="section-title">Why this partnership makes sense<br>for both of us.</h2>
+    <p class="section-sub">Earn passive income with no fine print — both sides win. Transparency is the key — here's why we think this is genuinely beneficial for both of us.</p>
+
+    <div class="why-grid">
+      <div class="why-visual">
+        <div class="scenario-title">Real earnings scenarios</div>
+        <div class="scenario">
+          <div class="scenario-head">Slow month — 2 confirmed visits</div>
+          <div class="scenario-body">
+            Signing grant: <strong>$300</strong> (first month only)<br>
+            2 confirmed visits × $100: <strong>$200</strong><br>
+            Monthly total: <strong>$250</strong> + $300 grant = <strong>$550</strong>
+          </div>
+          <span class="scenario-earn">You earn $550 in month 1</span>
+        </div>
+        <div class="scenario">
+          <div class="scenario-head">Average month — 4 confirmed visits</div>
+          <div class="scenario-body">
+            4 confirmed visits × $100: <strong>$400</strong><br>
+            Annualized: <strong>$5,400/year</strong><br>
+            From one small sign in your window.
+          </div>
+          <span class="scenario-earn">You earn $450/month avg</span>
+        </div>
+        <div class="scenario">
+          <div class="scenario-head">Strong month — 8 confirmed visits</div>
+          <div class="scenario-body">
+            8 confirmed visits × $100: <strong>$600</strong><br>
+            This happens in busy seasons — spring flooding, post-storm surges.
+          </div>
+          <span class="scenario-earn">You earn $850 that month</span>
+        </div>
+      </div>
+
+      <div class="why-points">
+        <div class="why-point">
+          <div class="why-point-icon">🎯</div>
+          <div>
+            <div class="why-point-title">Your recommendation carries weight money can't buy.</div>
+            <div class="why-point-desc">When a customer walks in after a disaster, your word means everything to them. That trust you've built makes you uniquely positioned to help them — and to earn from it passively, just by being the expert they already see you as.</div>
+          </div>
+        </div>
+        <div class="why-point">
+          <div class="why-point-icon">📍</div>
+          <div>
+            <div class="why-point-title">Your store is already where people go in a crisis.</div>
+            <div class="why-point-desc">When water, fire or mold damage hits, people head straight to their neighborhood. Your store is often the first door they walk through. Being ready with a real solution makes you the most helpful place on the block.</div>
+          </div>
+        </div>
+        <div class="why-point">
+          <div class="why-point-icon">🔄</div>
+          <div>
+            <div class="why-point-title">You help your customers more — and earn while doing it.</div>
+            <div class="why-point-desc">When a customer asks about water or mold damage, you can now hand them a real, trusted solution — and earn $100 every time that visit is confirmed. No selling. No follow-up. Just being more useful to people who already walk through your door.</div>
+          </div>
+        </div>
+        <div class="why-point">
+          <div class="why-point-icon">💻</div>
+          <div>
+            <div class="why-point-title">Your online visibility grows — at no cost to you.</div>
+            <div class="why-point-desc">Flooded.com is an established domain with real authority. A do-follow link from our partner page to your website genuinely helps your Google ranking — particularly for local searches. It's worth real money if you were paying an SEO agency for it.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT YOU GET -->
+<section class="section benefits" id="benefits">
+  <div class="section-inner">
+    <div class="section-label">Your complete benefits package</div>
+    <h2 class="section-title">Four real benefits.<br>Zero hidden conditions.</h2>
+    <p class="section-sub">Every benefit we offer is spelled out in writing in the partnership agreement. Here's exactly what you get, in plain language.</p>
+
+    <div class="benefits-grid">
+      <div class="benefit-card">
+        <div class="benefit-num">01</div>
+        <div class="benefit-icon">💵</div>
+        <div class="benefit-title">$300 Signing Grant</div>
+        <div class="benefit-amount">$300 — yours to keep</div>
+        <div class="benefit-desc">We send you a check for $300 within 14 business days of both parties signing the partnership agreement. This payment has no performance conditions attached — you don't have to refer a single customer to keep it. It's our way of saying we value your willingness to partner with us from day one.</div>
+        <div class="benefit-detail">The signing grant is non-refundable after a 30-day period. It is paid via Zelle, Venmo, PayPal or ACH to the business owner. No invoicing required from your side — we initiate the payment automatically.</div>
+      </div>
+
+      <div class="benefit-card">
+        <div class="benefit-num">02</div>
+        <div class="benefit-icon">💰</div>
+        <div class="benefit-title">$50/Month + $100 Per Confirmed Visit</div>
+        <div class="benefit-amount">$50/mo retainer + $100 per visit</div>
+        <div class="benefit-desc">Every customer who calls us and mentions your store name or code, and books a confirmed on-site visit, earns you $100 — on top of your $50 monthly retainer. Everything runs on our side — you don't need to log anything, follow up, or do any paperwork.</div>
+        <div class="benefit-detail">Payments are sent monthly for all confirmed visits in the prior month, via your preferred method: Zelle, Venmo, PayPal or ACH — your choice, confirmed at onboarding. No fees deducted. You receive an itemized statement. No cap on monthly earnings — the more customers you refer, the more you earn. Restoration jobs include water damage, fire damage, smoke remediation, and mold remediation.</div>
+      </div>
+
+      <div class="benefit-card">
+        <div class="benefit-num">03</div>
+        <div class="benefit-icon">🔗</div>
+        <div class="benefit-title">A Real SEO Backlink</div>
+        <div class="benefit-amount">Ongoing digital value</div>
+        <div class="benefit-desc">We build a dedicated page on Flooded.com for every certified local partner — a real page with your store name, location, a description of your business, and a direct link to your website. This is a do-follow link, meaning Google counts it as a genuine endorsement from our domain to yours.</div>
+        <div class="benefit-detail">Local SEO agencies charge $200–500/month to build links of this quality. Ours is free and permanent for as long as the partnership is active. The page is indexed by Google within 1–2 weeks of going live. We will also list your partnership in relevant local business directories where Flooded.com has a presence, amplifying the effect.</div>
+      </div>
+
+      <div class="benefit-card">
+        <div class="benefit-num">04</div>
+        <div class="benefit-icon">🚶</div>
+        <div class="benefit-title">Increased Foot Traffic</div>
+        <div class="benefit-amount">Ongoing local visibility</div>
+        <div class="benefit-desc">Our sign in your window doesn't just represent a passive referral — it actively attracts people dealing with property damage emergencies who might not have walked in otherwise. Water damage victims are often in their neighborhood looking for immediate help and supplies.</div>
+        <div class="benefit-detail">Customers referred by us often arrive needing cleaning supplies, fans, buckets, mops, dehumidifiers, and protective gear. These are purchases they make at your store on the way to or from a damage situation. We also recommend our partner stores to every customer we serve in your area, including in follow-up emails after job completion.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section steps-section" id="how">
+  <div class="section-inner">
+    <div class="section-label">The process</div>
+    <h2 class="section-title">From handshake to first payment<br>in five simple steps.</h2>
+    <p class="section-sub">The entire onboarding process takes less than 30 minutes total, spread over two weeks. Here's exactly what happens from the moment you say yes.</p>
+
+    <div class="steps-timeline">
+      <div class="step-item">
+        <div class="step-dot">1</div>
+        <div class="step-content">
+          <div class="step-label">Day 1</div>
+          <div class="step-title">You submit your application or sign the agreement</div>
+          <div class="step-desc">Fill out the short form on this page or reach out to us directly by phone or email. We'll confirm receipt within one business day. If you already have a signed copy of the partnership agreement from one of our representatives, you can skip the form — just email the signed copy to <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="7808190a0c161d0a0b381e1417171c1d1c561b1715">[email&#160;protected]</a>.</div>
+          <div class="step-callout">✅ Takes about 5 minutes. No financial information required.</div>
+        </div>
+      </div>
+
+      <div class="step-item">
+        <div class="step-dot">2</div>
+        <div class="step-content">
+          <div class="step-label">Days 2–3</div>
+          <div class="step-title">We finalize the agreement and set up your store code</div>
+          <div class="step-desc">A member of our team will call or email to confirm your details, answer any questions, and send the formal partnership agreement for signing. We'll also assign your store a unique store code — printed on your sign and referral cards. When a customer calls us and mentions your store name or code, that visit is attributed to you automatically.</div>
+          <div class="step-callout">✅ Your store code is printed on every sign and referral card. Any customer who mentions it when they call us gets attributed to you — automatically.</div>
+        </div>
+      </div>
+
+      <div class="step-item">
+        <div class="step-dot">3</div>
+        <div class="step-content">
+          <div class="step-label">Days 3–5</div>
+          <div class="step-title">We ship your partner kit — at our expense</div>
+          <div class="step-desc">Once the agreement is signed, we ship your complete partner kit. This includes: a professional window cling or mounted sign with your store's dedicated phone number printed on it, a supply of referral cards with QR codes for customers to take, a small counter display holder for the referral cards, and a certificate of partnership for display if you want it.</div>
+          <div class="step-callout">✅ All materials are branded and professional. Installation takes under 5 minutes.</div>
+        </div>
+      </div>
+
+      <div class="step-item">
+        <div class="step-dot">4</div>
+        <div class="step-content">
+          <div class="step-label">Within 14 business days</div>
+          <div class="step-title">Your $300 signing grant arrives</div>
+          <div class="step-desc">Once the partnership agreement is executed and your kit has shipped, we process your $300 signing grant. Payment is sent via your preferred method — Zelle, Venmo, PayPal or ACH direct deposit. You pick at onboarding. You will receive a payment confirmation by email. No invoicing required — we process it automatically on our end.</div>
+          <div class="step-callout">✅ $300 hits your account. No strings, no conditions, no performance required.</div>
+        </div>
+      </div>
+
+      <div class="step-item">
+        <div class="step-dot">5</div>
+        <div class="step-content">
+          <div class="step-label">Ongoing — monthly</div>
+          <div class="step-title">You earn $100 for every confirmed visit — automatically</div>
+          <div class="step-desc">Every time a customer mentions your store name or code when they call us, and a confirmed on-site visit takes place, you earn $100. Your $50 monthly retainer is paid separately on the 1st of each month. The entire system runs on our side — you never need to track, report, or follow up on anything.</div>
+          <div class="step-callout">✅ Completely passive after setup. The sign does the work. You collect the commission.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EARNINGS CALCULATOR -->
+<section class="section calc-section" id="calculator">
+  <div class="section-inner">
+    <div class="section-label">Earnings estimator</div>
+    <h2 class="section-title">See what the partnership could<br>earn your business.</h2>
+    <p class="section-sub">Every store is different. Use this calculator to estimate your potential annual earnings based on your location's foot traffic and customer volume.</p>
+
+    <div class="calc-box">
+      <div class="calc-left">
+        <div class="calc-title">Your Earnings Estimator</div>
+        <div class="calc-sub">Adjust the sliders to reflect your store's situation. These are conservative estimates — active partners often exceed them.</div>
+
+        <div class="calc-slider-group">
+          <div class="calc-slider-label">
+            <span>Monthly customer foot traffic</span>
+            <span id="traffic-val">300 customers</span>
+          </div>
+          <input type="range" id="traffic" min="50" max="2000" value="300" step="50" oninput="calcEarnings()">
+        </div>
+
+        <div class="calc-slider-group">
+          <div class="calc-slider-label">
+            <span>% who mention water/mold/fire damage</span>
+            <span id="mention-val">3%</span>
+          </div>
+          <input type="range" id="mention" min="1" max="15" value="3" step="1" oninput="calcEarnings()">
+        </div>
+
+        <div class="calc-slider-group">
+          <div class="calc-slider-label">
+            <span>% of those who book with us</span>
+            <span id="convert-val">40%</span>
+          </div>
+          <input type="range" id="convert" min="10" max="80" value="40" step="5" oninput="calcEarnings()">
+        </div>
+
+        <div style="margin-top: 24px; background: rgba(255,255,255,0.05); border-radius: 12px; padding: 20px;">
+          <div style="font-size: 12px; color: var(--muted); margin-bottom: 8px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;">Industry context</div>
+          <div style="font-size: 13px; color: rgba(139,165,196,0.8); line-height: 1.7;">
+            In a typical month, about 2–5% of hardware store customers are actively dealing with a water, mold, or fire situation at home. After major storms or weather events, this can spike to 15–20%. Spring thaw and hurricane season are peak periods.
+          </div>
+        </div>
+      </div>
+
+      <div class="calc-right">
+        <div class="calc-result">
+          <div class="calc-result-label">Estimated annual earnings</div>
+          <div class="calc-total" id="annual-total">$5,510</div>
+          <div class="calc-period">Plus your $300 signing grant in year one</div>
+
+          <div class="calc-breakdown">
+            <div class="calc-row">
+              <span>Est. monthly referrals</span>
+              <span id="monthly-refs">4</span>
+            </div>
+            <div class="calc-row">
+              <span>Est. monthly bookings</span>
+              <span id="monthly-book">2</span>
+            </div>
+            <div class="calc-row">
+              <span>Monthly commission</span>
+              <span id="monthly-earn">$200</span>
+            </div>
+            <div class="calc-row">
+              <span>Annual earnings (retainer + jobs)</span>
+              <span id="annual-earn">$4,610</span>
+            </div>
+            <div class="calc-row">
+              <span>Year 1 signing grant</span>
+              <span>$300</span>
+            </div>
+            <div class="calc-row highlight">
+              <span><strong>Year 1 total earnings</strong></span>
+              <span id="year1-total">$4,910</span>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top: 16px; font-size: 12px; color: var(--muted); line-height: 1.6; text-align: center;">
+          Estimates are illustrative. Actual earnings depend on store traffic, conversation rate, and local restoration demand. Many partners earn more than these projections.
+        </div>
+
+        <a href="#signup" onclick="document.getElementById('signup').scrollIntoView({behavior:'smooth'});return false;" style="display:block; margin-top:16px; background:var(--sky); color:var(--navy); text-align:center; padding:14px; border-radius:10px; font-size:15px; font-weight:700; text-decoration:none;">
+          Start Earning — Apply Now →
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT WE ASK -->
+<section class="section ask-section">
+  <div class="section-inner">
+    <div class="section-label">Your responsibilities</div>
+    <h2 class="section-title">What we actually ask of you.<br>(It's not much.)</h2>
+    <p class="section-sub">We want to be completely transparent about what the partnership requires on your end. The honest answer: very little.</p>
+
+    <div class="ask-grid">
+      <div>
+        <div class="section-label" style="margin-bottom:20px;">What you agree to do</div>
+        <div class="ask-list">
+          <div class="ask-item">
+            <div class="ask-check">✓</div>
+            <div>
+              <div class="ask-text-title">Display our sign in a visible location</div>
+              <div class="ask-text-desc">A window cling or small mounted sign near your entrance or register. We provide it, we pay to ship it, and it takes about 3 minutes to put up. That's the core of the arrangement.</div>
+            </div>
+          </div>
+          <div class="ask-item">
+            <div class="ask-check">✓</div>
+            <div>
+              <div class="ask-text-title">Keep referral cards available at the counter</div>
+              <div class="ask-text-desc">A small holder with our cards sits near your register. When a customer mentions water, fire or mold damage, you hand them a card — or just point to the number. That's the entire sales process we ask of you.</div>
+            </div>
+          </div>
+          <div class="ask-item">
+            <div class="ask-check">✓</div>
+            <div>
+              <div class="ask-text-title">Mention our number when the topic comes up naturally</div>
+              <div class="ask-text-desc">You don't need a pitch. When someone asks what to do about their flooded basement, you say: "Here, call these guys — they're local and good." That's it. No scripts, no pressure, no selling.</div>
+            </div>
+          </div>
+          <div class="ask-item">
+            <div class="ask-check">✓</div>
+            <div>
+              <div class="ask-text-title">Let us know if materials need replacing</div>
+              <div class="ask-text-desc">If the sign fades, the cards run out, or you need a replacement kit, just email or call us. We ship replacements at our cost, no questions asked.</div>
+            </div>
+          </div>
+          <div class="ask-item">
+            <div class="ask-check">✓</div>
+            <div>
+              <div class="ask-text-title">Give 30 days notice if you want to end the partnership</div>
+              <div class="ask-text-desc">That's the only contractual obligation with teeth. Either party can exit with 30 days written notice. All earned commissions up to that point are paid in full. No penalties, no clawback of the signing grant after day 30.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="not-ask">
+          <div class="not-ask-title">What we do NOT ask of you</div>
+          <div class="not-list">
+            <div class="not-item">
+              <div class="not-x">✗</div>
+              <span><strong>No sales quotas.</strong> You are never required to hit a referral minimum. Some months you'll refer five people. Some months zero. Either is fine.</span>
+            </div>
+            <div class="not-item">
+              <div class="not-x">✗</div>
+              <span><strong>No cold calling on our behalf.</strong> You never need to initiate a conversation about restoration with customers — only respond when they bring it up.</span>
+            </div>
+            <div class="not-item">
+              <div class="not-x">✗</div>
+              <span><strong>No tracking or reporting.</strong> Our system handles all call logging and commission calculation automatically. You receive the report — you don't create it.</span>
+            </div>
+            <div class="not-item">
+              <div class="not-x">✗</div>
+              <span><strong>No exclusivity requirement.</strong> You can carry any other products or referral arrangements you want. We don't ask for exclusivity in any form.</span>
+            </div>
+            <div class="not-item">
+              <div class="not-x">✗</div>
+              <span><strong>No upfront investment.</strong> All signage, materials, and kit shipping are paid by Flooded.com. You spend nothing to become a partner.</span>
+            </div>
+            <div class="not-item">
+              <div class="not-x">✗</div>
+              <span><strong>No long-term commitment.</strong> The agreement auto-renews month to month after the first year, and either party can exit with 30 days notice at any time.</span>
+            </div>
+            <div class="not-item">
+              <div class="not-x">✗</div>
+              <span><strong>No liability.</strong> As an independent contractor relationship, you bear no legal exposure for our work. What we do at job sites is entirely our responsibility.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section testi-section">
+  <div class="section-inner">
+    <div class="section-label">Partner stories</div>
+    <h2 class="section-title">What our partners say.</h2>
+    <p class="section-sub">These are real partners who have been in the program. Their words, not ours.</p>
+
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-earnings">Earned $1,900 in 6 mo.</div>
+        <div class="testi-quote">"</div>
+        <div class="testi-text">I was skeptical at first — I figured there had to be a catch. But the $300 payment arrived exactly when they said it would. Since then it's just been easy money. A customer comes in, I hand them the card, and a month later I get a payment notification. It's become a meaningful addition to our monthly revenue.</div>
+        <div class="testi-author">
+          <div class="testi-avatar">🔨</div>
+          <div>
+            <div class="testi-name">Michael R.</div>
+            <div class="testi-store">Independent Hardware Store, Nassau County</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-earnings">Earned $3,200 in 8 mo.</div>
+        <div class="testi-quote">"</div>
+        <div class="testi-text">After last spring's flooding, I was referring three or four customers a week to Flooded. The commission that month was over $1,200. I've never had a passive income stream like this before. And the customers I referred came back to thank me — it built a lot of goodwill for my store too.</div>
+        <div class="testi-author">
+          <div class="testi-avatar">🔧</div>
+          <div>
+            <div class="testi-name">Sandra K.</div>
+            <div class="testi-store">Plumbing Supply, Queens</div>
+          </div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-earnings">Earned $800 in 4 mo.</div>
+        <div class="testi-quote">"</div>
+        <div class="testi-text">The SEO backlink alone was worth it to me — I've been trying to improve our Google ranking for years. But then the commissions started coming in and I realized this is just a legitimately good deal. I tell every business owner I know about it. It's free money for doing basically nothing extra.</div>
+        <div class="testi-author">
+          <div class="testi-avatar">🧹</div>
+          <div>
+            <div class="testi-name">David T.</div>
+            <div class="testi-store">Cleaning Supply, Brooklyn</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section faq-section" id="faq">
+  <div class="section-inner">
+    <div class="section-label">Common questions</div>
+    <h2 class="section-title">Everything you might want to know<br>before saying yes.</h2>
+
+    <div class="faq-grid">
+      <div class="faq-item">
+        <div class="faq-q">How do I know my store's referrals are being counted?</div>
+        <div class="faq-a">Every partner gets a unique store code printed on their sign and referral cards. When a customer calls us and mentions your store name or code, and a confirmed on-site visit takes place, you earn $100. On the 5th of each month you receive an earnings statement showing all attributed visits and commissions. If you ever have a question about an attribution, just email us.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What if a customer calls from home after visiting my store?</div>
+        <div class="faq-a">Any customer who mentions your store name or code when they call us — whether they're still in your store, outside, or calling later from home after picking up your card — gets attributed to you. It's the store code that counts, not where the call is made from.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Are there any types of jobs that don't count for commission?</div>
+        <div class="faq-a">Commissions apply to any confirmed on-site visit (free estimate) attributed to your store code: water damage remediation, mold removal, fire and smoke damage restoration. The visit must actually take place — if a customer schedules but cancels before our team arrives, that visit does not qualify. No-shows do not qualify either.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What if I want to end the partnership?</div>
+        <div class="faq-a">Send us an email or text to (917) 352-8800 with 30 days notice — that's all. We'll process any outstanding commissions for visits already confirmed within that window. After 30 days, you remove our signage and we close out your partner page. <strong>No penalties, no clawback</strong> of any payments already made.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Can I have multiple Flooded signs in different parts of my store?</div>
+        <div class="faq-a">Absolutely. Some partners display a window cling at the entrance and a smaller counter sign near the register. We encourage whatever placement you're comfortable with. All calls route through the same store code regardless of which sign prompts them.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Is this exclusive — can I work with other restoration companies?</div>
+        <div class="faq-a">The agreement is non-exclusive. You can maintain other referral arrangements with other companies. We simply ask that when a customer specifically asks for a restoration referral, you lead with Flooded — that's all. We don't control your business or limit your other relationships.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Who is Flooded.com?</div>
+        <div class="faq-a">We're a local, family-owned water, fire, and mold restoration company that has been serving New York homeowners and businesses for <strong>over 30 years</strong>. We have trucks across New York and are available 24/7 for any emergency. We are fully licensed and insured, and we <strong>guarantee every job we complete</strong> — no exceptions.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">How do you pay me — and how fast?</div>
+        <div class="faq-a">You choose your preferred payment method at onboarding: <strong>Zelle, Venmo, PayPal or ACH direct deposit</strong>. We don't deduct any fees regardless of which method you pick — what you earn is what you receive. The $300 signing grant is sent within 14 business days of signing. Monthly retainers go out on the 1st of each month. Visit commissions are paid within 14 business days of the confirmed visit. Zelle and Venmo payments typically arrive within minutes.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Do I need to verify jobs or collect any information from customers?</div>
+        <div class="faq-a">No. When a customer calls using their store code, our dispatch team handles everything — the assessment, the scheduling, the job, and the payment tracking. You have zero administrative work after the referral. Just hand them the card.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">How do you handle the tax reporting side?</div>
+        <div class="faq-a">If your annual earnings from the partnership exceed $600, we will issue you a 1099-NEC for the year, as is standard for independent contractor payments. We'll request your business EIN or SSN at the time of your first payment. You are responsible for reporting partnership income on your own tax return.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">How many partners do you accept per area?</div>
+        <div class="faq-a">We limit partnerships to one or two stores per defined geographic area (typically a 2–3 mile radius). This keeps your referral number meaningful and ensures we're not over-saturating any neighborhood. If you're in a competitive area, applying early matters.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What does the sign actually look like? Is it intrusive?</div>
+        <div class="faq-a">It's a professional, compact window cling or small mounted sign — roughly 8"×6". Clean design in Flooded.com branding with your unique store code printed on it. It's designed to look like a professional affiliation badge, not a loud advertisement. We can send you a photo of the final design before you commit.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SIGN UP FORM -->
+<section class="section signup-section" id="signup">
+  <div class="signup-inner">
+    <div class="signup-left">
+      <div class="section-label">Apply now</div>
+      <h2 class="section-title" style="color:var(--white);">Ready to earn $300<br>and counting?</h2>
+      <p style="font-size:16px; color:var(--muted); line-height:1.7; margin-top:16px; font-weight:300;">
+        The application takes under 5 minutes. A member of our team will follow up within one business day to confirm your details and walk you through the next steps.
+      </p>
+
+      <div class="signup-promise">
+        <div class="promise-item">
+          <span class="promise-icon">⚡</span>
+          <div class="promise-text"><strong>Response within 1 business day.</strong> We don't leave applications in a queue. Someone from our team will reach out personally.</div>
+        </div>
+        <div class="promise-item">
+          <span class="promise-icon">📦</span>
+          <div class="promise-text"><strong>Partner kit ships within 5 days of signing.</strong> Everything you need, at our expense, at your door.</div>
+        </div>
+        <div class="promise-item">
+          <span class="promise-icon">💵</span>
+          <div class="promise-text"><strong>$300 payment within 14 business days.</strong> No conditions. We've never missed a payment to a partner.</div>
+        </div>
+        <div class="promise-item">
+          <span class="promise-icon">📧</span>
+          <div class="promise-text"><strong>Reach us directly:</strong>  linor@gomarcomedia.com or (917) 352-8800 — anytime.</div>
+        </div>
+        <div class="promise-item">
+          <span class="promise-icon">🤝</span>
+          <div class="promise-text"><strong>One dedicated contact on our team.</strong> You'll have a specific person at Flooded.com to call or text anytime — for questions, replacements, payment inquiries, or anything else. You're never passed around or left waiting.</div>
+        </div>
+      </div>
+    </div>
+
+    <form class="signup-form" id="partner-form" novalidate>
+      <div class="form-title">Apply to Become a Partner</div>
+      <div class="form-sub">Takes about 5 minutes. We'll follow up within 1 business day.</div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="store-name">Store / Business Name <span style="color:#E53935;">*</span></label>
+          <input id="store-name" name="store_name" type="text" placeholder="Main Street Hardware" required>
+          <div class="field-error-message" aria-live="polite"></div>
+        </div>
+        <div class="form-group">
+          <label for="owner-name">Your Name <span style="color:#E53935;">*</span></label>
+          <input id="owner-name" name="name" type="text" placeholder="Mike Johnson" required>
+          <div class="field-error-message" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="phone-number">Phone Number <span style="color:#E53935;">*</span></label>
+          <input id="phone-number" name="phone" type="tel" placeholder="(917) 352-8800" required>
+          <div class="field-error-message" aria-live="polite"></div>
+        </div>
+        <div class="form-group">
+          <label for="email-address">Email Address</label>
+          <input id="email-address" name="email" type="email" placeholder="mike@mainstreeths.com">
+          <div class="field-error-message" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <div class="form-group full">
+        <label for="store-address">Store Address <span style="color:#E53935;">*</span></label>
+        <input id="store-address" name="addr" type="text" placeholder="123 Main Street, Manhasset, NY 11030" required>
+        <div class="field-error-message" aria-live="polite"></div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="store-type">Type of Store</label>
+          <select id="store-type" name="store_type">
+            <option value="">Select store type...</option>
+            <option>Hardware Store</option>
+            <option>Plumbing Supply</option>
+            <option>Cleaning Supply</option>
+            <option>Janitorial Supply</option>
+            <option>Paint & Home Improvement</option>
+            <option>Appliance Repair</option>
+            <option>Other</option>
+          </select>
+          <div class="field-error-message" aria-live="polite"></div>
+        </div>
+        <div class="form-group">
+          <label for="payment-method">Preferred Payment Method</label>
+          <select id="payment-method" name="payment">
+            <option value="">Select preferred method...</option>
+            <option>Zelle</option>
+            <option>Venmo</option>
+            <option>PayPal</option>
+            <option>ACH / Direct Deposit</option>
+          </select>
+          <div class="field-error-message" aria-live="polite"></div>
+        </div>
+      </div>
+
+      <div class="form-group full">
+        <label for="website">Your Website (if you have one)</label>
+        <input id="website" name="website" type="url" placeholder="https://www.mainstreeths.com">
+        <div class="field-error-message" aria-live="polite"></div>
+      </div>
+
+      <div class="form-group full">
+        <label for="additional-notes">Anything you'd like us to know? (optional)</label>
+        <textarea id="additional-notes" name="notes" placeholder="E.g. 'We get a lot of contractor customers' or 'Had a lot of flood damage referrals after last spring's storms'..."></textarea>
+        <div class="field-error-message" aria-live="polite"></div>
+      </div>
+
+      <p style="font-size:11px; color:#999; margin-bottom:10px;"><span style="color:#E53935;">*</span> Required fields</p>
+      <button class="form-submit" type="submit">Apply Now — Claim My $300 Grant →</button>
+      <div class="form-legal">By submitting this form, you're expressing interest in the program — not signing anything yet. A member of our team will follow up to answer questions and walk through the agreement with you. Your information is never shared or sold.</div>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-brand" style="line-height:1.2;">Flooded<span>.com</span><div style="font-size:9px; color:#5A7A9A; letter-spacing:0.18em; text-transform:uppercase; margin-top:2px;">Partners Program</div></div>
+  <div class="footer-links">
+    <a href="#">Home</a>
+    <a href="#">About Us</a>
+    <a href="#">Services</a>
+    <a href="#">Partner Program</a>
+    <a href="mailto:linor@gomarcomedia.com">Contact</a>
+  </div>
+  <div class="footer-legal">© 2026 Flooded.com. All rights reserved. | linor@gomarcomedia.com | (917) 352-8800 | <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="a5d5c4d7d1cbc0d7d6e5c3c9cacac1c0c18bc6cac8">[email&#160;protected]</a></div>
+</footer>
+
+<!-- Notification Toast -->
+<div id="notification"></div>
+
+<script>
+function calcEarnings() {
+  const traffic    = parseInt(document.getElementById('traffic').value);
+  const mentionPct = parseInt(document.getElementById('mention').value) / 100;
+  const convertPct = parseInt(document.getElementById('convert').value) / 100;
+
+  // Update slider labels
+  document.getElementById('traffic-val').textContent = traffic.toLocaleString() + ' customers';
+  document.getElementById('mention-val').textContent  = Math.round(mentionPct * 100) + '%';
+  document.getElementById('convert-val').textContent  = Math.round(convertPct * 100) + '%';
+
+  // Core math
+  const monthlyRefs  = Math.round(traffic * mentionPct);          // customers who mention damage
+  const monthlyVisits = Math.round(monthlyRefs * convertPct);     // of those, who book a visit
+  const retainer     = 50;                                         // monthly retainer always paid
+  const visitFee     = 100;                                         // per confirmed visit
+  const visitEarnings = monthlyVisits * visitFee;
+  const monthlyEarn  = retainer + visitEarnings;                  // total monthly
+  const annualEarn   = monthlyEarn * 12;                          // annualized
+  const year1Total   = annualEarn + 300;                          // add signing grant year 1
+
+  // Update result display
+  document.getElementById('monthly-refs').textContent  = monthlyRefs;
+  document.getElementById('monthly-book').textContent  = monthlyVisits;
+  document.getElementById('monthly-earn').textContent  = '$' + retainer + ' + $' + visitEarnings.toLocaleString();
+  document.getElementById('annual-earn').textContent   = '$' + annualEarn.toLocaleString();
+  document.getElementById('year1-total').textContent   = '$' + year1Total.toLocaleString();
+  document.getElementById('annual-total').textContent  = '$' + year1Total.toLocaleString();
+}
+
+function handleSubmit(event) {
+  event.preventDefault();
+
+  const form = document.getElementById('partner-form');
+  const name = document.getElementById('store-name');
+  const owner = document.getElementById('owner-name');
+  const phone = document.getElementById('phone-number');
+  const email = document.getElementById('email-address');
+  const address = document.getElementById('store-address');
+  const storeType = document.getElementById('store-type');
+  const payment = document.getElementById('payment-method');
+  const website = document.getElementById('website');
+  const notes = document.getElementById('additional-notes');
+
+  const fields = [name, owner, phone, email, address, storeType, payment, website, notes];
+  let firstInvalid = null;
+  let formIsValid = true;
+
+  fields.forEach(field => {
+    if (!validateField(field)) {
+      formIsValid = false;
+      if (!firstInvalid) firstInvalid = field;
+    }
+  });
+
+  if (!formIsValid) {
+    firstInvalid.focus();
+    return;
+  }
+
+  showNotification('Thank you for applying! A member of the Flooded.com partner team will be in touch within one business day.', 'success');
+
+  const formData = new FormData();
+  formData.append('action', 'flooded_partner_apply');
+  formData.append('store_name', name.value.trim());
+  formData.append('name', owner.value.trim());
+  formData.append('phone', phone.value.trim());
+  formData.append('email', email.value.trim());
+  formData.append('addr', address.value.trim());
+  formData.append('store_type', storeType.value || '');
+  formData.append('payment', payment.value || '');
+  formData.append('website', website.value.trim());
+  formData.append('notes', notes.value.trim());
+  fetch('/wp-admin/admin-ajax.php', { method: 'POST', body: formData });
+}
+
+function setFieldError(field, message) {
+  field.classList.add('error-field');
+  field.classList.remove('success-field');
+  const errorElement = field.parentElement.querySelector('.field-error-message');
+  if (errorElement) {
+    errorElement.textContent = message;
+  }
+}
+
+function clearFieldError(field) {
+  field.classList.remove('error-field', 'success-field');
+  const errorElement = field.parentElement.querySelector('.field-error-message');
+  if (errorElement) {
+    errorElement.textContent = '';
+  }
+}
+
+const notification = document.getElementById('notification');
+const closeBtn = document.createElement('button');
+closeBtn.innerHTML = '×';
+closeBtn.className = 'notification-close';
+notification.appendChild(closeBtn);
+
+function showNotification(message, type = 'error') {
+  notification.innerHTML = '';
+  notification.appendChild(closeBtn.cloneNode(true));
+  
+  const content = document.createElement('div');
+  content.className = 'notification-content';
+  content.innerHTML = message;
+  notification.appendChild(content);
+  
+  notification.className = type;
+  notification.classList.add('show');
+  
+  // Auto-hide after 5 seconds
+  setTimeout(() => hideNotification(), 5000);
+  
+  closeBtn.onclick = hideNotification;
+}
+
+function hideNotification() {
+  notification.classList.remove('show');
+  notification.classList.add('hide');
+  setTimeout(() => {
+    notification.classList.remove('hide', 'success');
+  }, 300);
+}
+
+function validateField(field) {
+  const value = field.value.trim();
+  const isRequired = field.hasAttribute('required');
+  let isValid = true;
+  let errorMsg = '';
+
+  clearFieldError(field);
+
+  if (isRequired && !value) {
+    isValid = false;
+    errorMsg = 'This field is required.';
+  } else if (field.type === 'tel' && value) {
+    const digits = value.replace(/\D/g, '');
+    if (digits.length < 10) {
+      isValid = false;
+      errorMsg = 'Please enter a valid phone number.';
+    }
+  } else if (field.type === 'email' && value) {
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailRegex.test(value)) {
+      isValid = false;
+      errorMsg = 'Please enter a valid email address.';
+    }
+  } else if (field.type === 'url' && value) {
+    try {
+      const urlValue = value.startsWith('http://') || value.startsWith('https://') ? value : 'https://' + value;
+      new URL(urlValue);
+    } catch (error) {
+      isValid = false;
+      errorMsg = 'Please enter a valid website URL.';
+    }
+  }
+
+  if (isValid) {
+    if (value) {
+      field.classList.add('success-field');
+    }
+    return true;
+  }
+
+  setFieldError(field, errorMsg);
+  return false;
+}
+
+// Add real-time validation to all form fields
+document.querySelectorAll('.signup-form input, .signup-form select, .signup-form textarea').forEach(field => {
+  field.addEventListener('blur', () => validateField(field));
+  field.addEventListener('input', () => {
+    clearFieldError(field);
+  });
+});
+
+document.getElementById('partner-form').addEventListener('submit', handleSubmit);
+
+function animateProofCounters() {
+  const counters = document.querySelectorAll('.proof-num[data-target]');
+  counters.forEach(counter => {
+    const target = parseInt(counter.dataset.target, 10) || 0;
+    const prefix = counter.dataset.prefix || '';
+    const suffix = counter.dataset.suffix || '';
+    const duration = 1200;
+    const frameRate = 60;
+    const totalFrames = Math.round((duration / 1000) * frameRate);
+    let frame = 0;
+
+    const updateCounter = () => {
+      frame++;
+      const progress = Math.min(frame / totalFrames, 1);
+      const current = Math.round(target * progress);
+      counter.textContent = `${prefix}${current.toLocaleString()}${suffix}`;
+      if (progress < 1) {
+        requestAnimationFrame(updateCounter);
+      }
+    };
+
+    updateCounter();
+  });
+}
+
+// Run on load with default values
+calcEarnings();
+animateProofCounters();
+</script>
+</body>
+</html>
